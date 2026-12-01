@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" fill="none">
+  <!-- Circular Dark Badge -->
+  <g transform="translate(10, 10)">
+    <circle cx="50" cy="50" r="48" fill="#1C1E1D" stroke="#E85D04" stroke-width="2.5"/>
+    <circle cx="50" cy="50" r="44" fill="#141615"/>
+    
+    <!-- Ember & leaf wreath arc -->
+    <path d="M 20 62 C 16 42 28 22 50 18 C 65 15 82 24 86 42" stroke="#76C833" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M 50 18 C 52 14 58 12 62 14 C 64 16 64 20 60 22 C 55 24 51 21 50 18 Z" fill="#E85D04"/>
+    <path d="M 75 28 C 79 26 84 27 86 31 C 87 34 85 37 81 37 C 77 37 75 32 75 28 Z" fill="#76C833"/>
+    
+    <!-- Briquette silhouette icon with glowing ember core -->
+    <g transform="translate(28, 48)">
+      <polygon points="12,14 26,6 38,13 36,25 22,32 10,25" fill="#2E2824" stroke="#E85D04" stroke-width="1.5"/>
+      <ellipse cx="24" cy="19" rx="3.5" ry="3.5" fill="#FFAA00"/>
+      <polygon points="26,4 38,0 48,6 46,16 34,20 24,14" fill="#3D352F" stroke="#FF7700" stroke-width="1.2"/>
+    </g>
+
+    <!-- Bold E+ -->
+    <text x="35" y="44" font-family="'Plus Jakarta Sans', 'Arial Black', sans-serif" font-size="28" font-weight="900" fill="#FFFFFF" letter-spacing="-1">E</text>
+    <text x="56" y="38" font-family="'Plus Jakarta Sans', 'Arial Black', sans-serif" font-size="22" font-weight="900" fill="#E85D04">+</text>
+    
+    <!-- Small Leaf Sprouting from E -->
+    <path d="M 46 22 C 45 16 52 12 55 14 C 57 17 54 23 49 24 C 47 24 46 23 46 22 Z" fill="#76C833"/>
+  </g>
+
+  <!-- Typography Brand Text -->
+  <g transform="translate(125, 20)">
+    <!-- E+ Carbón -->
+    <text x="0" y="44" font-family="'Outfit', 'Montserrat', 'Plus Jakarta Sans', sans-serif" font-size="42" font-weight="900" letter-spacing="-0.5">
+      <tspan fill="#FFFFFF">E</tspan><tspan fill="#E85D04">+</tspan><tspan fill="#F0F3F1">Carbón</tspan>
+    </text>
+    
+    <!-- Leaf on top of accent / ó -->
+    <path d="M 148 18 C 152 14 158 15 160 19 C 161 23 157 26 153 25 C 150 24 148 21 148 18 Z" fill="#76C833"/>
+
+    <!-- Slogan line with decorative rules -->
+    <g transform="translate(0, 56)">
+      <line x1="0" y1="5" x2="24" y2="5" stroke="#E85D04" stroke-width="1.5" stroke-linecap="round"/>
+      <text x="32" y="9" font-family="'Montserrat', sans-serif" font-size="10.5" font-weight="800" fill="#A8B3AB" letter-spacing="2.8">CARBÓN QUE TRANSFORMA</text>
+      <line x1="228" y1="5" x2="252" y2="5" stroke="#76C833" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- GEI Endorsement -->
+    <g transform="translate(2, 75)">
+      <text x="0" y="8" font-family="'Plus Jakarta Sans', sans-serif" font-size="10" font-weight="600" fill="#9CA3AF" letter-spacing="0.5">
+        Una marca de <tspan font-weight="800" fill="#FFFFFF">GEI</tspan><tspan font-weight="800" fill="#76C833">+</tspan>
+      </text>
+    </g>
+  </g>
+</svg>
