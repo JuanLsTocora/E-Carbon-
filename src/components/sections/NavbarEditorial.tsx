@@ -32,7 +32,7 @@ export const NavbarEditorial: React.FC<NavbarEditorialProps> = ({ variant }) => 
     : 'inline-flex items-center gap-1.5 sm:gap-2 rounded-full bg-[#142818] text-[#F7F4ED] px-3 sm:px-4 py-2 text-xs sm:text-sm font-semibold tracking-tight hover:bg-[#1e3a23] transition-colors border border-[#142818] whitespace-nowrap';
 
   return (
-    <header className={`sticky top-14 z-40 backdrop-blur-md ${navBg}`}>
+    <header className={`sticky top-0 z-40 backdrop-blur-md ${navBg}`}>
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-2 sm:gap-4 min-w-0">
         <a
           href="#inicio"
@@ -67,11 +67,10 @@ export const NavbarEditorial: React.FC<NavbarEditorialProps> = ({ variant }) => 
           <button
             type="button"
             onClick={() => setMenuOpen((prev) => !prev)}
-            className={`lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border transition-colors cursor-pointer ${
-              isDarkNav
-                ? 'border-white/20 text-[#F7F4ED] hover:bg-white/10'
-                : 'border-[#DDD6C5] text-[#121212] hover:bg-[#EFECE3]'
-            }`}
+            className={`lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border transition-colors cursor-pointer ${isDarkNav
+              ? 'border-white/20 text-[#F7F4ED] hover:bg-white/10'
+              : 'border-[#DDD6C5] text-[#121212] hover:bg-[#EFECE3]'
+              }`}
             aria-label={menuOpen ? 'Cerrar menú' : 'Abrir menú'}
           >
             {menuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
@@ -82,22 +81,20 @@ export const NavbarEditorial: React.FC<NavbarEditorialProps> = ({ variant }) => 
       {/* Mobile Dropdown */}
       {menuOpen && (
         <div
-          className={`lg:hidden border-t px-4 py-5 space-y-3 ${
-            isDarkNav
-              ? 'bg-[#121212] border-white/15'
-              : 'bg-[#F7F4ED] border-[#DDD6C5]'
-          }`}
+          className={`lg:hidden border-t px-4 py-5 space-y-3 ${isDarkNav
+            ? 'bg-[#121212] border-white/15'
+            : 'bg-[#F7F4ED] border-[#DDD6C5]'
+            }`}
         >
           {NAV_LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
               onClick={() => setMenuOpen(false)}
-              className={`block py-2 text-sm font-medium border-b ${
-                isDarkNav
-                  ? 'text-[#F7F4ED] border-white/10'
-                  : 'text-[#121212] border-[#DDD6C5]'
-              }`}
+              className={`block py-2 text-sm font-medium border-b ${isDarkNav
+                ? 'text-[#F7F4ED] border-white/10'
+                : 'text-[#121212] border-[#DDD6C5]'
+                }`}
             >
               {link.label}
             </a>
