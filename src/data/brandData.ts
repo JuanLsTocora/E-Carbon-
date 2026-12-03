@@ -314,42 +314,6 @@ export const SALES_POINTS: SalesPoint[] = [
     image: '/images/exhibidor-promotora.jpg',
     imageAlt: 'Punto autorizado E+Carbón Bosques de Rosablanca',
   },
-  {
-    id: 'el-rumiante',
-    name: 'Carnes El Rumiante',
-    zone: 'Aliado Cárnico',
-    address: 'Dirección por confirmar — Villavicencio',
-    city: 'Villavicencio, Meta',
-    schedule: 'Junto a tus cortes para asado',
-    mapUrl:
-      'https://www.google.com/maps/search/?api=1&query=Carnes+El+Rumiante+Villavicencio+Meta',
-    image: '/images/exhibidor-supermercado.jpg',
-    imageAlt: 'Punto de venta Carnes El Rumiante en Villavicencio',
-  },
-  {
-    id: 'bullmart',
-    name: 'BullMart Supermarket',
-    zone: 'Supermercado Aliado',
-    address: 'Dirección por confirmar — Villavicencio',
-    city: 'Villavicencio, Meta',
-    schedule: 'Disponible en zona de asados',
-    mapUrl:
-      'https://www.google.com/maps/search/?api=1&query=BullMart+Supermarket+Villavicencio+Meta',
-    image: '/images/exhibidor-supermercado.jpg',
-    imageAlt: 'BullMart Supermarket Villavicencio aliado E+Carbón',
-  },
-  {
-    id: 'condominio-alana',
-    name: 'Condominio Alana',
-    zone: 'Punto Residencial',
-    address: 'Dirección por confirmar — Condominio Alana',
-    city: 'Villavicencio, Meta',
-    schedule: 'Abastecimiento directo para residentes',
-    mapUrl:
-      'https://www.google.com/maps/search/?api=1&query=Condominio+Alana+Villavicencio+Meta',
-    image: '/images/hero-kraft-briquetas.jpg',
-    imageAlt: 'Presentaciones E+Carbón disponibles en Condominio Alana',
-  },
 ];
 
 export const BRAND_HISTORY = {
@@ -380,5 +344,6 @@ export const BRAND_HISTORY = {
     lateralProcess: '/images/empaque-historia-lateral.jpg',
     lateralUses: '/images/empaque-usos-lateral.jpg',
     promoterExhibitor: '/images/exhibidor-promotora.jpg',
+    teamExhibitor: '/images/equipo-aliados-ecarbon.jpg',
   },
 };

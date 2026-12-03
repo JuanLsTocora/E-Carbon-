@@ -150,8 +150,8 @@ export const SalesPointsDirectory: React.FC<SalesPointsDirectoryProps> = ({
 
           <div className="lg:col-span-5 relative min-h-[280px] overflow-hidden border-t lg:border-t-0 lg:border-l border-white/15 group">
             <img
-              src={BRAND_HISTORY.editorialImages.promoterExhibitor}
-              alt="Exhibidor y asesoría comercial E+Carbón en punto de venta"
+              src={BRAND_HISTORY.editorialImages.teamExhibitor}
+              alt="Equipo E+Carbón y exhibidor comercial para aliados"
               className="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
             />
           </div>
