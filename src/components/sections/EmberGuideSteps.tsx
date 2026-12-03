@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import { Flame, Play } from 'lucide-react';
 import { EMBER_GUIDE_STEPS, VersionId } from '../../data/brandData';
 import { EditorialCard, EditorialReveal } from '../shared/MotionPrimitives';
@@ -8,6 +8,32 @@ interface EmberGuideStepsProps {
 }
 
 export const EmberGuideSteps: React.FC<EmberGuideStepsProps> = ({ variant }) => {
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          video.play().catch(() => {
+            // Autoplay fallback handled by native controls
+          });
+        } else {
+          video.pause();
+          // Reset to start when user scrolls back up above the video
+          if (entry.boundingClientRect.top > 0) {
+            video.currentTime = 0;
+          }
+        }
+      },
+      { threshold: 0.45 }
+    );
+
+    observer.observe(video);
+    return () => observer.disconnect();
+  }, []);
   const isDarkContrast = variant === 'eco' || variant === 'b2b';
 
   const sectionBg = isDarkContrast
@@ -42,8 +68,10 @@ export const EmberGuideSteps: React.FC<EmberGuideStepsProps> = ({ variant }) => 
             <div className="w-full max-w-[340px] rounded-2xl border border-white/15 bg-black/40 p-3">
               <div className="relative w-full aspect-[9/16] rounded-xl overflow-hidden bg-[#0a140c]">
                 <video
+                  ref={videoRef}
                   src="/videos/carbon-e-plus.mp4"
                   controls
+                  muted
                   playsInline
                   preload="metadata"
                   className="w-full h-full object-contain block"
