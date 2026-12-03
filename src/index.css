@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --color-kraft: #F7F4ED;
+  --color-stone-warm: #EFECE3;
+  --color-forest: #142818;
+  --color-charcoal: #121212;
+  --color-leaf: #5A9E28;
+}
+
+@layer base {
+  html,
+  body {
+    scroll-behavior: smooth;
+    scroll-padding-top: 120px;
+    font-family: var(--font-sans);
+    background-color: #F7F4ED;
+    color: #121212;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+}
+
+/* Editorial hairlines and utility helpers */
+.editorial-border-light {
+  border: 1px solid #DDD6C5;
+}
+
+.editorial-border-dark {
+  border: 1px solid rgba(247, 244, 237, 0.16);
+}
